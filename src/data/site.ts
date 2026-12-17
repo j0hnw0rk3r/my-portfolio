@@ -97,7 +97,7 @@ export const experience: ExperienceEntry[] = [
     summary:
       'Full-stack developer building internal and client-facing products across call center, CRM, CMS, and admin tooling.',
     highlights: [
-      'Built VCCA, a call center application with agent console, queuing, and supervisor dashboard.',
+      'Built call center tooling with an agent console, queuing, and a supervisor dashboard.',
       'Developed CRM systems for managing customer data, pipelines, and communication workflows.',
       'Delivered CMS and admin platforms for content and operations management.',
     ],
@@ -108,10 +108,11 @@ export const experience: ExperienceEntry[] = [
     start: '2012',
     end: 'Present',
     summary:
-      'Built web and mobile products for clients and personal projects, including Pabs and Pabsync.',
+      'Built web and mobile products for clients and personal projects, including Pabs, PabSync, Upstimate, and VoIPMe.',
     highlights: [
-      'Designed and shipped Pabs, a food, grocery, and errands delivery mobile app.',
-      'Built Pabsync, a work management platform for developers with AI collaboration.',
+      'Designed and shipped Pabs, a Flutter super-app for food delivery, rides, and errands.',
+      'Built PabSync, a multi-tenant work management platform with AI collaboration, and its white-labeled deployment Upstimate for a BPO company.',
+      'Shipped VoIPMe, a Flutter SIP softphone with a push relay and NestJS backend.',
       'Delivered end-to-end client projects spanning frontend, backend, and mobile.',
     ],
   },
